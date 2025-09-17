@@ -1,0 +1,279 @@
+{
+    "meta": {
+        "title": "Isabella & Miguel - Nuestra Boda",
+        "description": "Te invitamos a celebrar nuestro amor. Isabella y Miguel - 15 de diciembre, 2025",
+        "ogTitle": "Isabella & Miguel - Nuestra Boda",
+        "ogDescription": "Te invitamos a celebrar nuestro amor el 15 de diciembre, 2025",
+        "ogImage": "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg"
+    },
+    "navigation": {
+        "logo": "I & M",
+        "menu": [
+            {
+                "label": "Inicio",
+                "href": "#inicio"
+            },
+            {
+                "label": "Nuestra Historia",
+                "href": "#historia"
+            },
+            {
+                "label": "Itinerario",
+                "href": "#itinerario"
+            },
+            {
+                "label": "RSVP",
+                "href": "#rsvp"
+            }
+        ]
+    },
+    "hero": {
+        "backgroundImage": "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg",
+        "invitation": "Con amor te invitamos a celebrar",
+        "couple": {
+            "bride": "Isabella",
+            "groom": "Miguel"
+        },
+        "date": "15 de Diciembre, 2025",
+        "location": "Ciudad de M\u00e9xico",
+        "buttons": {
+            "primary": "Confirmar Asistencia",
+            "secondary": "Ver Detalles"
+        },
+        "countdownLabels": {
+            "days": "D\u00edas",
+            "hours": "Horas",
+            "minutes": "Min",
+            "seconds": "Seg"
+        },
+        "weddingDateTime": "2025-12-15T16:00:00"
+    },
+    "story": {
+        "title": "Nuestra Historia",
+        "image": "https://i.pinimg.com/736x/8f/b5/b1/8fb5b1abeddd2091faccbeed58b820ef.jpg",
+        "imageAlt": "Isabella y Miguel - Compromiso",
+        "paragraphs": [
+            "Hace cinco a\u00f1os, nuestros caminos se cruzaron en la universidad y desde entonces supimos que est\u00e1bamos destinados a estar juntos. Lo que comenz\u00f3 como una amistad especial se convirti\u00f3 en el amor m\u00e1s puro y verdadero que jam\u00e1s imaginamos.",
+            "Hoy, queremos compartir este momento tan especial con las personas que m\u00e1s amamos. Gracias por ser parte de nuestro viaje y por acompa\u00f1arnos en este nuevo cap\u00edtulo de nuestras vidas."
+        ],
+        "gratitude": {
+            "title": "Con gratitud infinita",
+            "text": "Agradecemos especialmente a nuestras familias: Los Rodr\u00edguez y Los Garc\u00eda, por su amor incondicional, apoyo constante y por ense\u00f1arnos el verdadero significado del amor y la uni\u00f3n familiar."
+        }
+    },
+    "weddingParty": {
+        "title": "Nuestros Padrinos",
+        "subtitle": "Personas especiales que nos acompa\u00f1ar\u00e1n en este momento sagrado y nos guiar\u00e1n en nuestro matrimonio.",
+        "padrinos": [
+            {
+                "names": "Carlos & Mar\u00eda",
+                "role": "Padrinos de Lazo",
+                "description": "Nos unir\u00e1n con el lazo que simboliza la uni\u00f3n eterna de nuestros corazones y almas.",
+                "image": "https://i.pinimg.com/736x/ed/09/cd/ed09cdf121b440f415d6773ee8f2519c.jpg"
+            },
+            {
+                "names": "Roberto & Ana",
+                "role": "Padrinos de Velaci\u00f3n",
+                "description": "Nos cubrir\u00e1n con el velo que representa la protecci\u00f3n y bendici\u00f3n divina sobre nuestro matrimonio.",
+                "image": "https://i.pinimg.com/736x/cb/1a/22/cb1a22735f8a86d07f1f46bb1f8dc120.jpg"
+            },
+            {
+                "names": "Luis & Carmen",
+                "role": "Padrinos de Anillos",
+                "description": "Entregar\u00e1n los anillos que sellar\u00e1n nuestro compromiso eterno de amor y fidelidad.",
+                "image": "https://i.pinimg.com/1200x/83/8c/50/838c503ec2282f24384dae73c2d32909.jpg"
+            },
+            {
+                "names": "Diego & Sof\u00eda",
+                "role": "Padrinos de Arras",
+                "description": "Presentar\u00e1n las arras que simbolizan nuestra promesa de compartir y administrar juntos nuestros bienes.",
+                "image": "https://i.pinimg.com/736x/95/59/fb/9559fb33c71239a8b1511cc0febc8975.jpg"
+            }
+        ]
+    },
+    "itinerary": {
+        "title": "Itinerario del D\u00eda",
+        "subtitle": "Todos los detalles de nuestro d\u00eda especial para que no te pierdas ning\u00fan momento.",
+        "events": [
+            {
+                "number": "1",
+                "title": "Ceremonia Religiosa",
+                "time": "16:00 hrs",
+                "venue": "Parroquia San Jos\u00e9",
+                "address": "Av. Insurgentes Sur 1234, Roma Norte",
+                "mapId": "parroquia",
+                "image": "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg",
+                "imageAlt": "Parroquia San Jos\u00e9"
+            },
+            {
+                "number": "2",
+                "title": "C\u00f3ctel de Bienvenida",
+                "time": "18:00 - 19:30 hrs",
+                "venue": "Jard\u00edn Hacienda Los Olivos",
+                "includes": "Canap\u00e9s, bebidas y m\u00fasica en vivo"
+            },
+            {
+                "number": "3",
+                "title": "Cena y Celebraci\u00f3n",
+                "time": "19:30 - 02:00 hrs",
+                "venue": "Sal\u00f3n Principal Hacienda Los Olivos",
+                "includes": "Cena de tres tiempos, barra libre, DJ y mariachi",
+                "mapId": "hacienda",
+                "image": "https://images.pixabay.com/photos/2017/09/25/13/12/couch-2783773_1280.jpg",
+                "imageAlt": "Hacienda Los Olivos"
+            }
+        ]
+    },
+    "gallery": {
+        "title": "Nuestros Momentos",
+        "images": [
+            {
+                "src": "https://images.pexels.com/photos/1024993/pexels-photo-1024993.jpeg",
+                "alt": "Momento especial 1"
+            },
+            {
+                "src": "https://i.pinimg.com/1200x/5e/42/8e/5e428e23004c0d6852b5691a56a3e21a.jpg",
+                "alt": "Momento especial 2"
+            },
+            {
+                "src": "https://i.pinimg.com/736x/9c/91/d8/9c91d8e181f07540a612172871d8e24d.jpg",
+                "alt": "Momento especial 3"
+            }
+        ]
+    },
+    "gifts": {
+        "title": "Mesa de Regalos",
+        "mainTitle": "Tu Presencia es Nuestro Regalo",
+        "paragraphs": [
+            "Lo m\u00e1s importante para nosotros es compartir este momento especial contigo. Tu presencia y cari\u00f1o son los regalos m\u00e1s valiosos que podr\u00edamos recibir.",
+            "Sin embargo, si deseas obsequiarnos algo para nuestro nuevo hogar, hemos preparado una lista de sugerencias que nos ayudar\u00e1n a comenzar esta nueva etapa juntos."
+        ],
+        "buttons": [
+            {
+                "text": "Ver Mesa de Regalos Liverpool",
+                "url": "javascript:void(0)",
+                "action": "alert('Redirigiendo a Liverpool...')",
+                "primary": true
+            },
+            {
+                "text": "Ver Lista Amazon",
+                "url": "javascript:void(0)",
+                "action": "alert('Redirigiendo a Amazon...')",
+                "primary": false
+            }
+        ]
+    },
+    "rsvp": {
+        "title": "Confirma tu Asistencia",
+        "subtitle": "Por favor confirma tu asistencia antes del 1 de diciembre para poder organizar todos los detalles de nuestra celebraci\u00f3n.",
+        "form": {
+            "fields": {
+                "name": "Nombre Completo *",
+                "email": "Correo Electr\u00f3nico *",
+                "phone": "Tel\u00e9fono",
+                "attendance": "\u00bfConfirmas tu asistencia? *",
+                "companions": "N\u00famero de Acompa\u00f1antes",
+                "menu": "Preferencia de Men\u00fa",
+                "allergies": "Alergias o Restricciones Alimentarias",
+                "message": "Mensaje para los Novios"
+            },
+            "attendanceOptions": [
+                {
+                    "value": "si",
+                    "label": "S\u00ed, asistir\u00e9 con mucho gusto"
+                },
+                {
+                    "value": "no",
+                    "label": "No podr\u00e9 asistir"
+                }
+            ],
+            "companionOptions": [
+                {
+                    "value": "0",
+                    "label": "Solo yo"
+                },
+                {
+                    "value": "1",
+                    "label": "1 acompa\u00f1ante"
+                },
+                {
+                    "value": "2",
+                    "label": "2 acompa\u00f1antes"
+                },
+                {
+                    "value": "3",
+                    "label": "3 acompa\u00f1antes"
+                }
+            ],
+            "menuOptions": [
+                {
+                    "value": "carne",
+                    "label": "Carne"
+                },
+                {
+                    "value": "pescado",
+                    "label": "Pescado"
+                },
+                {
+                    "value": "vegetariano",
+                    "label": "Vegetariano"
+                },
+                {
+                    "value": "vegano",
+                    "label": "Vegano"
+                }
+            ],
+            "submitButton": "Enviar Confirmaci\u00f3n"
+        },
+        "successMessage": {
+            "title": "\u00a1Confirmaci\u00f3n Recibida!",
+            "text": "Gracias por confirmar tu asistencia. Nos emociona mucho celebrar contigo este d\u00eda tan especial.",
+            "calendarButton": "Agregar al Calendario"
+        }
+    },
+    "socialSharing": {
+        "title": "Comparte Nuestra Alegr\u00eda",
+        "subtitle": "Ay\u00fadanos a difundir la noticia de nuestra boda y comparte tu emoci\u00f3n con familiares y amigos.",
+        "messages": {
+            "facebook": "\u00a1Isabella y Miguel se casan! Acomp\u00e1\u00f1anos en su d\u00eda especial el 15 de diciembre, 2025.",
+            "whatsapp": "\u00a1Isabella y Miguel se casan! \ud83d\udc92 Acomp\u00e1\u00f1anos en su d\u00eda especial el 15 de diciembre, 2025.",
+            "twitter": "\u00a1Isabella y Miguel se casan! \ud83d\udc92 Acomp\u00e1\u00f1anos en su d\u00eda especial el 15 de diciembre, 2025."
+        }
+    },
+    "contact": {
+        "title": "Contacto",
+        "contacts": [
+            {
+                "title": "Coordinadora de Bodas",
+                "name": "Alejandra Mart\u00ednez",
+                "image": "https://i.pinimg.com/1200x/1c/9a/f2/1c9af20e150ee3a659354c9d328d0284.jpg",
+                "phone": "+52 55 1234 5678",
+                "email": "alejandra@bodasperfectas.com",
+                "hours": "Lun - Vie: 9:00 - 18:00"
+            },
+            {
+                "title": "Dudas Generales",
+                "name": "Familia Rodr\u00edguez-Garc\u00eda",
+                "phone": "+52 55 9876 5432",
+                "email": "boda@isabellaymiguel.com",
+                "whatsapp": "WhatsApp disponible 24/7"
+            }
+        ]
+    },
+    "footer": {
+        "coupleNames": "Isabella & Miguel",
+        "date": "15 de Diciembre, 2025",
+        "quote": "Dos corazones, una sola alma. Gracias por ser parte de nuestro amor eterno.",
+        "copyright": "\u00a9 2025 Isabella & Miguel. Hecho con amor para nuestros seres queridos."
+    },
+    "maps": {
+        "parroquia": {
+            "title": "Parroquia San Jos\u00e9",
+            "address": "Av. Insurgentes Sur 1234, Roma Norte, Ciudad de M\u00e9xico"
+        },
+        "hacienda": {
+            "title": "Hacienda Los Olivos",
+            "address": "Carretera M\u00e9xico-Cuernavaca Km 25, Tlalpan, Ciudad de M\u00e9xico"
+        }
+    }
+}
