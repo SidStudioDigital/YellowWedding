@@ -1205,6 +1205,8 @@ function initializeRsvpForm() {
 }
 
 function initializeMapFunctions() {
+    
+
     window.openMap = function(location) {
         const modal = document.getElementById('map-modal');
         const title = document.getElementById('map-title');
@@ -1217,11 +1219,18 @@ function initializeMapFunctions() {
                 <div class="space-y-4">
                     <p class="text-text-secondary">${mapConfig.address}</p>
                     <div class="bg-gray-200 h-64 rounded-lg flex items-center justify-center">
-                        <p class="text-gray-500">Mapa de Google Maps aquí</p>
+                        <iframe
+                            src="${mapConfig.frame}"
+                            width="620"
+                            height="250"
+                            style="border: 0"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            ></iframe>
                     </div>
                     <div class="flex gap-4">
-                        <a href="https://maps.google.com" target="_blank" class="btn-primary">Abrir en Google Maps</a>
-                        <a href="https://waze.com" target="_blank" class="btn-secondary">Abrir en Waze</a>
+                        <a href="${mapConfig.link}" target="_blank" class="btn-primary">Abrir en Google Maps</a>
                     </div>
                 </div>
             `;
